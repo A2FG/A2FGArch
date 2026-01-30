@@ -1,4 +1,4 @@
-# ?? Custom Arch-based Linux System (Early Concept)
+# 🐧 Custom Arch-based Linux System (Early Concept)
 
 <div align="center">
 
@@ -10,11 +10,11 @@
 
 ---
 
-## ?? Overview
+## 📖 Overview
 
 This project is **not just another Linux distribution**. It is a personal attempt to build a Linux system from the ground up, with full understanding of every component and why it exists.
 
-### ?? Core Goals
+### 🎯 Core Goals
 
 The goal is to create a system that is:
 
@@ -27,7 +27,7 @@ The goal is to create a system that is:
 
 ---
 
-## ?? Why a Custom System?
+## 💡 Why a Custom System?
 
 The difference is **not** about the window manager or theming alone.
 
@@ -35,7 +35,7 @@ The difference is **not** about the window manager or theming alone.
 
 | Aspect | Focus |
 |--------|-------|
-| **Default Installation** | What gets installed � and what does **not** |
+| **Default Installation** | What gets installed — and what does **not** |
 | **System Services** | How many services run while the system is idle |
 | **Performance** | Application and terminal startup speed |
 | **Design** | Every choice being **intentional**, not pre-packaged |
@@ -44,7 +44,7 @@ The difference is **not** about the window manager or theming alone.
 
 ---
 
-## ?? System Direction
+## 🎯 System Direction
 
 ### Philosophy
 
@@ -64,7 +64,7 @@ After installation, you get:
 
 ---
 
-## ?? Default Theme
+## 🎨 Default Theme
 
 The default system theme uses **blue and purple** tones:
 
@@ -85,44 +85,44 @@ The default system theme uses **blue and purple** tones:
 
 ### Applied To
 
-- ?? Terminal
-- ??? Wallpapers
-- ?? Overall system appearance
+- 💻 Terminal
+- 🖼️ Wallpapers
+- 🎨 Overall system appearance
 
 ---
 
-## ?? AI Usage Philosophy
+## 🧠 AI Usage Philosophy
 
 > **AI is not a replacement for development or learning.**
 
 ### AI is Used Only As
 
-- ?? A guide
-- ?? A reference
-- ?? A learning assistant
+- 📚 A guide
+- 📖 A reference
+- 🎓 A learning assistant
 
 **All implementation, decisions, and understanding are done manually**, with real documentation and sources.
 
 ---
 
-## ?? Project Status
+## 📦 Project Status
 
 ```
-?? Planning and learning phase
-?? Not ready for daily use
-?? Long-term personal project
+🧠 Planning and learning phase
+🚧 Not ready for daily use
+🧪 Long-term personal project
 ```
 
 | Phase | Status |
 |-------|--------|
-| Planning | ? In Progress |
-| Development | ? Not Started |
-| Testing | ? Not Started |
-| Release | ? Not Started |
+| Planning | ✅ In Progress |
+| Development | ⏳ Not Started |
+| Testing | ⏳ Not Started |
+| Release | ⏳ Not Started |
 
 ---
 
-## ?? About Me
+## 👤 About Me
 
 I am a **Linux enthusiast** focused on learning how systems work internally, not just using them.
 
@@ -130,7 +130,7 @@ This is my **first public repository** after 7 private projects, and a **serious
 
 ---
 
-## ??? Roadmap
+## 🗺️ Roadmap
 
 - [ ] System architecture planning
 - [ ] Package selection and justification
@@ -142,7 +142,7 @@ This is my **first public repository** after 7 private projects, and a **serious
 
 ---
 
-## ?? License
+## 📄 License
 
 This project is currently unlicensed. A license will be added as the project develops.
 
@@ -150,6 +150,6 @@ This project is currently unlicensed. A license will be added as the project dev
 
 <div align="center">
 
-**Built with ?? and a passion for understanding Linux**
+**Built with 💜 and a passion for understanding Linux**
 
 </div>
